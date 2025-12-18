@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <meta name="author" content="Ibrahim Elsarawy | Front End Developer">
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header id="header">
+        <nav class="navbar navbar-expand-md">
+            <div class="container py-2">
+
+                <div class="d-flex align-items-center">
+                    <div class="logo-circle">
+                        <i class="fa-solid fa-utensils text-white"></i>
+                    </div>
+
+                    <div class="ms-3">
+                        <h1 class="h4 fw-bold m-0 text-dark">What's For Dinner</h1>
+                        <p class="small text-muted m-0">Your daily meal inspiration</p>
+                    </div>
+                </div>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu">
+                    <i class="fa-solid fa-bars fs-3 text-secondary"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav ms-auto gap-3 align-items-lg-center d-lg-flex ">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-bookmark i  me-2"></i>
+                                <span class="d-inline d-md-none ">Saved Recipes</span>
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-clock-rotate-left i me-2"></i>
+                                <span class="d-inline d-md-none">Recent</span>
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-gear i me-2"></i>
+                                <span class="d-inline d-md-none ">Settings</span>
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link d-flex align-items-center" href="#">
+                                <img src="images/avatar-2.jpg" class="profile-img me-2" alt="Profile">
+                                <span class="d-inline d-md-none">Profile</span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="recipe" class="bg-section rounded-4 py-5  border-orange-100  overflow-hidden">
+        </section>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
